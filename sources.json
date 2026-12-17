@@ -1,0 +1,27 @@
+{
+  "verified": "2026-12-17",
+  "source": "https://yandex.ru/maps/org/u_iriny/125801946034/",
+  "name": "У Ирины",
+  "address": "Москва, ул. Знаменские Садки, 3, корп. 1",
+  "phone": "+7 (915) 181-58-78",
+  "hours": "Пн–Пт 10:00–19:00; Сб 10:00–16:00; Вс 11:00–20:00",
+  "confirmedFeatures": [
+    "Ремонт кожи"
+  ],
+  "photos": [
+    {
+      "file": "photo-1.webp",
+      "source": "https://avatars.mds.yandex.net/get-altay/20880388/2a000001a0af68b5627dd167697108f21668/XXL_height"
+    },
+    {
+      "file": "photo-2.webp",
+      "source": "https://avatars.mds.yandex.net/get-altay/20655612/2a000001a0af6808882700a0ce66bf8277ae/XXL_height"
+    },
+    {
+      "file": "photo-3.webp",
+      "source": "https://avatars.mds.yandex.net/get-altay/20692571/2a000001a0af68082689064b04177f783037/XXL_height"
+    }
+  ],
+  "logo": null,
+  "notes": "Only confirmed Yandex Maps facts. No unverified prices or review quotations. Original My Ryadom and first batch unchanged."
+}
